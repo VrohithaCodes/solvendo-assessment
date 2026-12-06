@@ -1,0 +1,16 @@
+
+# Python generated files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS files
+.DS_Store
+
+# Assessment datasets and evaluation files
+register_a.csv
+register_b.csv
+sample_key.csv
+
+# Generated output (we will decide separately whether to submit it)

@@ -1,0 +1,7 @@
+
+{
+  "expected_precision": 0.9132,
+  "expected_recall": 0.7847,
+  "expected_f1": 0.8441,
+  "how_you_measured": "Evaluated against the supplied sample_key.csv using evaluate_scoring.py. Candidate generation produced 248718 candidate pairs and recovered 1537 of 1649 known pairs (93.21% candidate recall). Final scoring threshold: 0.79."
+}

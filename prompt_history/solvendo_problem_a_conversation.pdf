@@ -1,0 +1,46 @@
+
+# Solvendo Internship Assessment – Problem A
+## AI Prompt History
+
+### 1. Understanding the problem
+- Help me understand the Problem A statement.
+- Explain the input CSV files, expected output, and constraints.
+- Help me develop an approach for matching company records across two datasets.
+
+### 2. Initial implementation
+- Help me build the Python solution step by step.
+- Explain the code before moving to the next implementation stage.
+- Help me normalize company names and compare company records.
+- Implement candidate generation and similarity scoring.
+
+### 3. Improving matching accuracy
+- Help me evaluate the matching algorithm using sample_key.csv.
+- Analyze precision, recall, and F1 score.
+- Help me identify false positives and false negatives.
+- Improve candidate generation to recover more correct matches.
+- Compare different matching thresholds and select a suitable threshold.
+- Use registry references as supporting evidence rather than relying on them alone.
+
+### 4. Runtime optimization
+- Help me optimize the algorithm to meet the 90-second runtime limit.
+- Identify repeated calculations and improve performance.
+- Optimize candidate selection and similarity calculations.
+- Precompute reusable values to reduce execution time.
+
+### 5. Testing and validation
+- Help me run the solution on the complete datasets.
+- Verify the generated matches.csv format using check_format.py.
+- Explain the difference between format validation and matching accuracy.
+- Check whether the solution uses only Python standard-library modules.
+- Check compatibility with offline Linux execution.
+
+### 6. Evaluation claims
+- Help me calculate expected precision, recall, and F1 score.
+- Prepare claims.json using the sample-key evaluation results.
+- Explain the limitations of the evaluation.
+
+### 7. Submission preparation
+- Help me create run.sh.
+- Organize the project into a Problem_A folder.
+- Prepare the GitHub repository.
+- Make sure the submission contains the required files and documentation.
