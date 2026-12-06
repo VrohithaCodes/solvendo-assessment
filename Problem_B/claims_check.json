@@ -1,0 +1,7 @@
+
+
+{
+  "expected_correct": 28.91,
+  "expected_brier": 0.06608,
+  "how_you_measured": "Expected_correct is the sum of the 30 confidence values assigned to the selected verdicts. Expected_brier is the mean expected three-class Brier loss. The selected verdict receives probability c and each alternative receives (1-c)/2. The expected loss accounts for both the probability that the selected verdict is correct and the probability that either alternative is correct. For each claim, this is calculated as 0.5 + c - 1.5*c^2. High confidence is assigned to claims directly established by official treaty texts, UN depositary records, and institutional membership records. Lower confidence is assigned to private or confidential claims that cannot be established from publicly available primary sources."
+}
